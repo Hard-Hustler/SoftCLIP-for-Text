@@ -15,7 +15,7 @@ The Clip model is a well-known multimodal representation learning framework that
 
 ### Installing
 
-* Downloading: git clone https://github.com/CZhao97/Text-based-SoftCLIP-Clip-model-softened-using-relaxed-similarity
+* Downloading: git clone https://github.com/Hard-Hustler/SoftCLIP-for-Text
 * pip install -r requirements.txt
 
 ### Executing program
